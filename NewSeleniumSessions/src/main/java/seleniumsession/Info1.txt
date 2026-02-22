@@ -1,0 +1,54 @@
+POM is a design pattern not a Framework.
+
+POM says for every Page there should be a seperate Java Class
+
+
+
+1. Page Layer - will contain java class for different pages.
+-- Each Pace will contain locator related to that page.
+-- Locators and Page Actions
+
+2. DriverFactory.java
+-- Initialize Driver, Initialize Properties - will read prop form config.prop
+-- Local & Remote Execution
+
+3. Config.Properties
+-- URL, Browser Headless, Enviornment, Highlight, Huburl
+-- SRP - Single Responsiblity Principle
+
+4. Test Cases - Test Layer
+-- TestNg, Annotation, Test Class, Assertion
+
+5. BaseTest.Java
+-- @BT - setup
+-- @AT - tearDown
+
+6. Utils/Lib
+-- ElementUtil.java
+-- ExcelUtil.java
+-- JavaScriptUtil.java
+-- Errors.java
+-- Constants.java
+
+7. Test Data
+-- ExcelFile -- .xlsx
+
+8. Report/Logs
+-- TestNg.htlm
+-- Allure Report
+-- Extent Report
+-- Logs -> log4j
+-- Screenshots
+-- TestNg Listeners
+-- Allure Listeners
+-- Retry Logic
+
+9. Test Runners
+-- testing_sanity.xml
+-- testing_regression.xml
+-- testing_master.xml
+-- testing_chrome.xml
+
+   pom.xml
+   
+   
